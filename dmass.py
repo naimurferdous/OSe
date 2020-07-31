@@ -44,4 +44,4 @@ async def send(ctx, *, content: str):
                 await client.say("DM can't Sent To : {} :x: ".format(member))
 
 
-client.run("NzM4NzAxNjQ5MDYwODIzMTAw.XyPvhQ.DsTlQUssnTUmc-GoZDzraxBxlBc")                
+client.run("NzM4NzAxNjQ5MDYwODIzMTAw.XyPvhQ.WiQm_D8Cf8Fy_eK8p8jR74Dilc4")                
