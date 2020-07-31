@@ -3,7 +3,7 @@ from discord.utils import get
 # Bot objects listen for commands on the channels they can "see" and react to them by 
 # calling the function with the same name
 
-bot = commands.Bot(command_prefix='.')
+bot = commands.Bot(command_prefix='!')
 
 # Here we register the below function with the bot Bot
 # We also specify that we want to pass information about the message containing the command
@@ -17,4 +17,4 @@ async def MSG(ctx, *, payload):
         for member in ctx.message.server.members:
             await bot.send_message(member, payload)
 
-bot.run('token')
+bot.run('NzM4Njg3MDUxNDE0ODk2NzAw.XyPh7Q.KgVsXv-Pfzz3LDnMtNg5afmvXtg')
