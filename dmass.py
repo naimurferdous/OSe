@@ -1,7 +1,4 @@
 @bot.command()
-async def dm(ctx, *, content):
-    for m in ctx.guild.members:
-        try: # it could fail if a user has DMs disabled
-            await m.send(content)
-        except:
-            pass
+async def dm(ctx, member: discord.Member, *, content):
+    channel = await member.create_dm()
+    await channel.send(content)
